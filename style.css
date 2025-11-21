@@ -277,11 +277,11 @@ rgba(0, 0, 0, 0.04);
 /* ORG CHART SECTION */
 .chart-section {
     padding: 60px 48px;
-    min-height: 600px; /* Made taller for 3 layers */
+    min-height: 600px;
     overflow-x: auto;
-    /* CHANGED: Background Zone Logic 
-       1. Dot pattern on top.
-       2. Linear gradient creates a hard line: Grey top (Strategy), White bottom (Execution).
+    /* BACKGROUND ZONES: 
+       1. Dot pattern overlay.
+       2. Hard gradient split: Top 55% Grey (Management), Bottom 45% White (Execution).
     */
     background-image: 
         radial-gradient(#cbd5e1 1px, transparent 1px),
@@ -294,33 +294,6 @@ rgba(0, 0, 0, 0.04);
     background-size: 20px 20px, 100% 100%;
 }
 
-/* NEW: The SME "Cap" for Layer 3 */
-.sme-cap {
-    background: var(--primary-dark);
-    color: #bae6fd;
-    font-size: 0.65rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    padding: 4px 12px;
-    border-radius: 6px 6px 0 0; /* Rounded top only */
-    width: fit-content;
-    margin: 0 auto; /* Center it */
-    margin-bottom: -1px; /* Overlap the border slightly */
-    position: relative;
-    z-index: 11; /* Sit on top of the card border */
-    border: 1px solid #1e3a8a;
-    border-bottom: none;
-    box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
-}
-
-/* Tweak to ensure the card below the cap looks connected */
-.sme-cap + .org-card {
-    border-top-left-radius: 0;
-    border-top-right-radius: 0;
-    margin-top: 0;
-}
-
 .chart-header {
     display: flex;
     justify-content: space-between;
@@ -330,48 +303,101 @@ rgba(0, 0, 0, 0.04);
     padding-bottom: 24px;
 }
 
-.chart-header h2 { margin: 0; font-size: 1.75rem; font-weight: 800;
-letter-spacing: -0.02em; }
-.chart-header p { margin: 8px 0 0 0; color: var(--slate-600); font-size:
-1rem; }
+.chart-header h2 { margin: 0; font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
+.chart-header p { margin: 8px 0 0 0; color: var(--slate-600); font-size: 1rem; }
 
-.legend { display: flex; gap: 20px; font-size: 0.8rem; font-weight: 600;
-text-transform: uppercase; letter-spacing: 0.05em; color: var(--slate-600);
-}
+.legend { display: flex; gap: 20px; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--slate-600); }
 .legend-item { display: flex; align-items: center; gap: 8px; }
 .dot { width: 10px; height: 10px; border-radius: 2px; }
 .dot-lead { background: #1e1b4b; }
 .dot-area { background: #e0e7ff; border: 1px solid #6366f1; }
-.dot-squad { background: white; border: 1px solid #10b981;
-border-left-width: 4px; }
+.dot-squad { background: white; border: 1px solid #10b981; border-left-width: 4px; }
 
 /* TREE CSS ENHANCED */
 .tree { display: flex; justify-content: center; margin-top: 20px; }
-.tree ul { padding-top: 20px; position: relative; transition: all 0.5s;
-display: flex; justify-content: center; padding-left: 0; }
-.tree li { float: left; text-align: center; list-style-type: none; position:
-relative; padding: 20px 10px 0 10px; transition: all 0.5s; }
+.tree ul { padding-top: 20px; position: relative; transition: all 0.5s; display: flex; justify-content: center; padding-left: 0; }
+.tree li { float: left; text-align: center; list-style-type: none; position: relative; padding: 20px 10px 0 10px; transition: all 0.5s; }
 
-/* Stronger Connectors */
+/* STANDARD CONNECTORS (Levels 1 & 2) */
 .tree li::before, .tree li::after {
     content: ''; position: absolute; top: 0; right: 50%;
     border-top: 2px solid var(--connector-color);
     width: 50%; height: 20px;
     z-index: 1;
 }
-.tree li::after { right: auto; left: 50%; border-left: 2px solid
-var(--connector-color); }
+.tree li::after { right: auto; left: 50%; border-left: 2px solid var(--connector-color); }
 .tree li:only-child::after, .tree li:only-child::before { display: none; }
 .tree li:only-child { padding-top: 0;}
 .tree li:first-child::before, .tree li:last-child::after { border: 0 none; }
-.tree li:last-child::before{ border-right: 2px solid var(--connector-color);
-border-radius: 0 8px 0 0; }
+.tree li:last-child::before{ border-right: 2px solid var(--connector-color); border-radius: 0 8px 0 0; }
 .tree li:first-child::after{ border-radius: 8px 0 0 0; }
 .tree ul ul::before{
     content: ''; position: absolute; top: 0; left: 50%;
     border-left: 2px solid var(--connector-color);
     width: 0; height: 20px;
     z-index: 1;
+}
+
+/* === LEVEL 3 OVERRIDE: VERTICAL STACK === */
+/* This forces the 3rd layer (Squads) to stack vertically like a totem pole */
+.tree ul ul {
+    flex-direction: column; /* Stack top-to-bottom */
+    align-items: center;
+    padding-top: 0; /* Remove top padding to pull them closer to manager */
+}
+
+/* Reset the horizontal lines for the vertical stack */
+.tree ul ul li {
+    width: 100%;
+    padding: 20px 0 0 0; /* Top padding only */
+}
+.tree ul ul li::before, 
+.tree ul ul li::after,
+.tree ul ul::before {
+    display: none; /* Hide standard horizontal connectors */
+}
+
+/* Draw new Vertical Connectors */
+/* Line from Manager down to first Squad */
+.tree ul li > ul {
+    position: relative;
+}
+.tree ul li > ul::after {
+    content: ''; position: absolute; top: -20px; left: 50%;
+    border-left: 2px solid var(--connector-color);
+    height: 100%; width: 0; z-index: 0;
+}
+
+/* Fix for the last item's line */
+.tree ul ul li:last-child { background: white; } /* Masks the line going further down */
+
+
+/* === SME CAP STYLING === */
+.sme-cap {
+    /* CHANGED: White background with Blue Outline */
+    background: white;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 3px 10px;
+    border-radius: 4px;
+    width: fit-content;
+    margin: 0 auto;
+    
+    /* PULL IT DOWN: Overlap the card below it */
+    position: relative;
+    top: 9px; /* Pushes it down onto the card border */
+    z-index: 20; /* Ensure it sits on top of the card border */
+}
+
+.sme-cap + .org-card {
+    /* Ensure card doesn't have weird border artifacts */
+    position: relative;
+    z-index: 10;
 }
 
 /* Richer Org Cards */
@@ -385,8 +411,7 @@ border-radius: 0 8px 0 0; }
     display: inline-block;
     border-radius: 12px;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0,
-0, 0, 0.03);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
     position: relative;
     z-index: 10;
     min-width: 160px;
@@ -420,11 +445,9 @@ border-radius: 0 8px 0 0; }
     background: white;
 }
 
-.role-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing:
-0.1em; margin-bottom: 6px; display: block; opacity: 0.6; font-weight: 700; }
+.role-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; display: block; opacity: 0.6; font-weight: 700; }
 .role-title { font-weight: 700; display: block; font-size: 0.95rem; }
-.role-detail { font-size: 0.75rem; color: var(--slate-400); margin-top: 4px;
-display: block; font-weight: 500; }
+.role-detail { font-size: 0.75rem; color: var(--slate-400); margin-top: 4px; display: block; font-weight: 500; }
 
 /* DYNAMICS SECTION */
 .dynamics-section { padding: 60px 48px; background: white; position:
