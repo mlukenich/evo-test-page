@@ -277,12 +277,48 @@ rgba(0, 0, 0, 0.04);
 /* ORG CHART SECTION */
 .chart-section {
     padding: 60px 48px;
-    background: #f8fafc;
-    min-height: 450px;
+    min-height: 600px; /* Made taller for 3 layers */
     overflow-x: auto;
-    /* Subtle dot pattern background for the chart area */
-    background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
-    background-size: 20px 20px;
+    /* CHANGED: Background Zone Logic 
+       1. Dot pattern on top.
+       2. Linear gradient creates a hard line: Grey top (Strategy), White bottom (Execution).
+    */
+    background-image: 
+        radial-gradient(#cbd5e1 1px, transparent 1px),
+        linear-gradient(to bottom, 
+            #f1f5f9 0%, 
+            #f1f5f9 55%, 
+            #ffffff 55%, 
+            #ffffff 100%
+        );
+    background-size: 20px 20px, 100% 100%;
+}
+
+/* NEW: The SME "Cap" for Layer 3 */
+.sme-cap {
+    background: var(--primary-dark);
+    color: #bae6fd;
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    padding: 4px 12px;
+    border-radius: 6px 6px 0 0; /* Rounded top only */
+    width: fit-content;
+    margin: 0 auto; /* Center it */
+    margin-bottom: -1px; /* Overlap the border slightly */
+    position: relative;
+    z-index: 11; /* Sit on top of the card border */
+    border: 1px solid #1e3a8a;
+    border-bottom: none;
+    box-shadow: 0 -2px 4px rgba(0,0,0,0.05);
+}
+
+/* Tweak to ensure the card below the cap looks connected */
+.sme-cap + .org-card {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+    margin-top: 0;
 }
 
 .chart-header {
