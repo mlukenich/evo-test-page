@@ -315,10 +315,16 @@ rgba(0, 0, 0, 0.04);
 
 /* TREE CSS ENHANCED */
 .tree { display: flex; justify-content: center; margin-top: 20px; }
-.tree ul { padding-top: 20px; position: relative; transition: all 0.5s; display: flex; justify-content: center; padding-left: 0; }
-.tree li { float: left; text-align: center; list-style-type: none; position: relative; padding: 20px 10px 0 10px; transition: all 0.5s; }
+.tree ul { 
+    padding-top: 20px; position: relative; transition: all 0.5s; 
+    display: flex; justify-content: center; padding-left: 0; 
+}
+.tree li { 
+    float: left; text-align: center; list-style-type: none; 
+    position: relative; padding: 20px 10px 0 10px; transition: all 0.5s; 
+}
 
-/* STANDARD CONNECTORS (Levels 1 & 2) */
+/* === LEVEL 1 & 2 CONNECTORS (The Managers - Horizontal) === */
 .tree li::before, .tree li::after {
     content: ''; position: absolute; top: 0; right: 50%;
     border-top: 2px solid var(--connector-color);
@@ -338,43 +344,52 @@ rgba(0, 0, 0, 0.04);
     z-index: 1;
 }
 
-/* === LEVEL 3 OVERRIDE: VERTICAL STACK === */
-/* This forces the 3rd layer (Squads) to stack vertically like a totem pole */
-.tree ul ul {
+/* === LEVEL 3 OVERRIDE: VERTICAL STACK (The Squads - Vertical) === */
+/* FIXED: We now target .tree ul ul ul (Level 3) instead of Level 2 */
+.tree ul ul ul {
     flex-direction: column; /* Stack top-to-bottom */
     align-items: center;
     padding-top: 0; /* Remove top padding to pull them closer to manager */
 }
 
-/* Reset the horizontal lines for the vertical stack */
-.tree ul ul li {
+/* Remove standard horizontal connectors for Level 3 items */
+.tree ul ul ul li {
     width: 100%;
     padding: 20px 0 0 0; /* Top padding only */
 }
-.tree ul ul li::before, 
-.tree ul ul li::after,
-.tree ul ul::before {
-    display: none; /* Hide standard horizontal connectors */
+/* Hide the horizontal hooks for these items */
+.tree ul ul ul li::before, 
+.tree ul ul ul li::after,
+.tree ul ul ul::before {
+    display: none; 
 }
 
-/* Draw new Vertical Connectors */
-/* Line from Manager down to first Squad */
-.tree ul li > ul {
+/* Draw the new Vertical Connector Line (Manager to Squads) */
+/* Target the Squad List UL that is inside a Manager LI */
+.tree ul ul li > ul {
     position: relative;
 }
-.tree ul li > ul::after {
-    content: ''; position: absolute; top: -20px; left: 50%;
+
+/* The vertical backbone line running down the squads */
+.tree ul ul li > ul::after {
+    content: ''; 
+    position: absolute; 
+    top: -20px; /* Start from the manager above */
+    left: 50%;
     border-left: 2px solid var(--connector-color);
-    height: 100%; width: 0; z-index: 0;
+    height: 100%; 
+    width: 0; 
+    z-index: 0;
 }
 
-/* Fix for the last item's line */
-.tree ul ul li:last-child { background: white; } /* Masks the line going further down */
-
+/* Optional: Mask the bottom of the line if it peeks out past the last card */
+.tree ul ul ul li:last-child {
+    background: transparent; 
+}
 
 /* === SME CAP STYLING === */
 .sme-cap {
-    /* CHANGED: White background with Blue Outline */
+    /* White background with Blue Outline */
     background: white;
     border: 1px solid var(--primary);
     color: var(--primary);
@@ -417,38 +432,7 @@ rgba(0, 0, 0, 0.04);
     min-width: 160px;
     text-align: left;
 }
-
-.org-card:hover {
-    transform: translateY(-4px) scale(1.02);
-    border-color: var(--primary);
-    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-}
-
-.org-card.root {
-    background: #1e1b4b;
-    color: white;
-    border: none;
-    box-shadow: 0 10px 15px -3px rgba(30, 27, 75, 0.4);
-}
-.org-card.root .role-label { color: #a5b4fc; opacity: 1; }
-.org-card.root .role-detail { color: #cbd5e1; }
-
-.org-card.manager {
-    background: #eff6ff;
-    border-color: #bfdbfe;
-    color: #1e40af;
-}
-.org-card.manager .role-label { color: #60a5fa; }
-
-.org-card.squad {
-    border-left: 4px solid #10b981;
-    background: white;
-}
-
-.role-label { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 6px; display: block; opacity: 0.6; font-weight: 700; }
-.role-title { font-weight: 700; display: block; font-size: 0.95rem; }
-.role-detail { font-size: 0.75rem; color: var(--slate-400); margin-top: 4px; display: block; font-weight: 500; }
-
+/* ... keep the rest of your org-card styles (hover, root, manager, squad, etc) ... */
 /* DYNAMICS SECTION */
 .dynamics-section { padding: 60px 48px; background: white; position:
 relative; z-index: 2;}
