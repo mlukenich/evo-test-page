@@ -59,7 +59,7 @@ body {
 
 /* UTILITIES */
 .container {
-    max-width: 1150px;
+    max-width: 1400px;
     margin: 0 auto;
     padding: 0 20px;
     animation: fadeInUp 0.8s ease-out forwards; /* Animate whole container
@@ -314,7 +314,7 @@ rgba(0, 0, 0, 0.04);
 .dot-squad { background: white; border: 1px solid #10b981; border-left-width: 4px; }
 
 /* TREE CSS ENHANCED */
-.tree { display: flex; justify-content: center; margin-top: 20px; }
+.tree { display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: 20px; }
 .tree ul { 
     padding-top: 20px; position: relative; transition: all 0.5s; 
     display: flex; justify-content: center; padding-left: 0; 
@@ -385,6 +385,36 @@ rgba(0, 0, 0, 0.04);
 /* Optional: Mask the bottom of the line if it peeks out past the last card */
 .tree ul ul ul li:last-child {
     background: transparent; 
+}
+
+/* Second layer: squads (separate, not nested under managers) */
+.squads-layer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+.squads-layer ul {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    max-width: 900px;
+}
+.squads-layer li { display: flex; justify-content: center; }
+
+/* Ensure squads don't get connector lines from tree rules */
+.squads-layer ul::before, .squads-layer li::before, .squads-layer li::after {
+    display: none !important;
+}
+
+/* Style for SME org-card so it matches other cards */
+.org-card.sme {
+    min-width: 160px;
+    padding: 16px 20px;
+    text-align: center;
 }
 
 /* === SME CAP STYLING === */
@@ -519,4 +549,160 @@ box-shadow: none; transform: none !important; }
     .container { width: 100%; max-width: none; padding: 0; }
     .hero::before, .hero::after { display: none; } /* Remove blurs for print
 */
+}
+
+/* DETAIL PAGE STYLES */
+.detail-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    padding: 60px 40px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.detail-hero::before, .detail-hero::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.4;
+    z-index: 0;
+}
+.detail-hero::before {
+    width: 300px;
+    height: 300px;
+    background: #2563eb;
+    top: -100px;
+    right: -50px;
+}
+.detail-hero::after {
+    width: 250px;
+    height: 250px;
+    background: #0ea5e9;
+    bottom: -50px;
+    left: -50px;
+}
+
+.back-link {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    color: #bae6fd;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 24px;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+.detail-hero h1 {
+    position: relative;
+    z-index: 1;
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 0 0 12px 0;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    background: linear-gradient(to right, #ffffff, #bfdbfe);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.role-subtitle {
+    position: relative;
+    z-index: 1;
+    color: #e0f2fe;
+    font-size: 1.1rem;
+    margin: 0;
+    font-weight: 300;
+}
+
+.detail-content {
+    padding: 60px 48px;
+    background: white;
+}
+
+.detail-section {
+    margin-bottom: 50px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.detail-section:last-child {
+    border-bottom: none;
+}
+
+.detail-section h2 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin: 0 0 20px 0;
+    color: var(--slate-800);
+    letter-spacing: -0.01em;
+}
+
+.detail-editable {
+    color: var(--slate-600);
+    font-size: 0.95rem;
+    line-height: 1.7;
+    padding: 16px;
+    border-radius: 8px;
+    border-left: 3px solid transparent;
+    background: #f8fafc;
+    transition: all 0.2s;
+}
+
+.detail-editable:focus {
+    background: #fefce8;
+    outline: none;
+    border-left-color: var(--primary);
+}
+
+.detail-footer {
+    padding: 40px 48px;
+    background: #f1f5f9;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.btn-back {
+    display: inline-block;
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 10px 20px;
+    border: 1px solid var(--primary);
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.btn-back:hover {
+    background: var(--primary);
+    color: white;
+}
+
+/* Org card links */
+.org-card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+    width: 100%;
+}
+
+.org-card-link:hover .org-card {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+}
+
+@media print {
+    .detail-hero { color: black; background: white !important; padding: 0 0 20px 0; border-bottom: 2px solid black; }
+    .detail-hero h1 { color: black; -webkit-text-fill-color: black; }
+    .detail-hero::before, .detail-hero::after { display: none; }
+    .detail-content { background: white; }
+    .back-link, .detail-footer { display: none; }
+    .detail-editable { background: white; border-left: none; }
 }

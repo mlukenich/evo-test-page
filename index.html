@@ -77,109 +77,134 @@
                 <div class="tree">
                     <ul>
                         <li>
-                            <div class="org-card root">
-                                <span class="role-label">Unit Lead</span>
-                                <span class="role-title">Head of Product</span>
-                            </div>
+                            <a href="detail-head-of-product.html" class="org-card-link">
+                                <div class="org-card root">
+                                    <span class="role-label">Unit Lead</span>
+                                    <span class="role-title">Head of Product</span>
+                                </div>
+                            </a>
 
+                            <!-- First layer: SME (as full org-card) + Managers -->
                             <ul>
                                 <li>
-                                    <div class="sme-cap">SMEs</div>
+                                    <a href="detail-smes.html" class="org-card-link">
+                                        <div class="org-card sme">
+                                            <span class="role-title">SMEs</span>
+                                        </div>
+                                    </a>
                                 </li>
                                 <li>
-                                    <div class="org-card manager">
-                                        <span class="role-label">Strategy</span>
-                                        <span class="role-title">Dir. Planning</span>
-                                    </div>
-                                    <ul>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Market Intel</span>
-                                                <span class="role-detail">Research Pod</span>
-                                            </div>
-                                        </li>
-                                    </ul>
+                                    <a href="detail-strategy.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Strategy</span>
+                                            <span class="role-title">Dir. Planning</span>
+                                        </div>
+                                    </a>
                                 </li>
                                 <li>
-                                    <div class="org-card manager">
-                                        <span class="role-label">Platform</span>
-                                        <span class="role-title">Tech Lead</span>
-                                    </div>
-                                    <ul>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Core Infra</span>
-                                                <span class="role-detail">Backend</span>
-                                            </div>
-                                        </li>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Data Ops</span>
-                                                <span class="role-detail">Analytics</span>
-                                            </div>
-                                        </li>
-                                    </ul>
+                                    <a href="detail-platform.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Platform</span>
+                                            <span class="role-title">Tech Lead</span>
+                                        </div>
+                                    </a>
                                 </li>
-
                                 <li>
-                                    <div class="org-card manager">
-                                        <span class="role-label">Growth</span>
-                                        <span class="role-title">Product Dir</span>
-                                    </div>
-                                    <ul>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Acquisition</span>
-                                                <span class="role-detail">Full Stack</span>
-                                            </div>
-                                        </li>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Retention</span>
-                                                <span class="role-detail">Lifecycle</span>
-                                            </div>
-                                        </li>
-                                    </ul>
+                                    <a href="detail-growth.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Growth</span>
+                                            <span class="role-title">Product Dir</span>
+                                        </div>
+                                    </a>
                                 </li>
-
                                 <li>
-                                    <div class="org-card manager">
-                                        <span class="role-label">Enterprise</span>
-                                        <span class="role-title">Sales Dir</span>
-                                    </div>
-                                    <ul>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Solutions</span>
-                                                <span class="role-detail">Integrations</span>
-                                            </div>
-                                        </li>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Success</span>
-                                                <span class="role-detail">Support</span>
-                                            </div>
-                                        </li>
-                                    </ul>
+                                    <a href="detail-enterprise.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Enterprise</span>
+                                            <span class="role-title">Sales Dir</span>
+                                        </div>
+                                    </a>
                                 </li>
-
                                 <li>
-                                    <div class="org-card manager">
-                                        <span class="role-label">Ops</span>
-                                        <span class="role-title">Ops Lead</span>
-                                    </div>
-                                    <ul>
-                                        <li>
-                                            <div class="org-card squad">
-                                                <span class="role-title">Enablement</span>
-                                                <span class="role-detail">Internal Tools</span>
-                                            </div>
-                                        </li>
-                                    </ul>
+                                    <a href="detail-ops.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Ops</span>
+                                            <span class="role-title">Ops Lead</span>
+                                        </div>
+                                    </a>
                                 </li>
-                            </ul>
                         </li>
                     </ul>
+
+                    <!-- Second layer: squads (separate, not nested under managers) -->
+                    <div class="squads-layer">
+                        <ul>
+                            <li>
+                                <a href="detail-market-intel.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Market Intel</span>
+                                        <span class="role-detail">Research Pod</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-core-infra.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Core Infra</span>
+                                        <span class="role-detail">Backend</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-data-ops.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Data Ops</span>
+                                        <span class="role-detail">Analytics</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-acquisition.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Acquisition</span>
+                                        <span class="role-detail">Full Stack</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-retention.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Retention</span>
+                                        <span class="role-detail">Lifecycle</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-solutions.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Solutions</span>
+                                        <span class="role-detail">Integrations</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-success.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Success</span>
+                                        <span class="role-detail">Support</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-enablement.html" class="org-card-link">
+                                    <div class="org-card squad">
+                                        <span class="role-title">Enablement</span>
+                                        <span class="role-detail">Internal Tools</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div> <div class="dynamics-section">
                 <div class="section-title">
