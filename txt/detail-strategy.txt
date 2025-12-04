@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dir. Planning - Project NEXUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Role Quick-Links Sidebar -->
+<div class="role-sidebar" id="roleSidebar">
+    <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+    <div class="sidebar-header">Roles & Squads</div>
+    <ul class="sidebar-links">
+        <li><a href="index.html" class="active">← Back to Org Chart</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Management</li>
+        <li><a href="detail-head-of-product.html">Head of Product</a></li>
+        <li><a href="detail-smes.html">SMEs</a></li>
+        <li><a href="detail-strategy.html">Dir. Planning</a></li>
+        <li><a href="detail-platform.html">Tech Lead</a></li>
+        <li><a href="detail-growth.html">Product Dir</a></li>
+        <li><a href="detail-enterprise.html">Sales Dir</a></li>
+        <li><a href="detail-ops.html">Ops Lead</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Squads</li>
+        <li><a href="detail-market-intel.html">Market Intel</a></li>
+        <li><a href="detail-core-infra.html">Core Infra</a></li>
+        <li><a href="detail-data-ops.html">Data Ops</a></li>
+        <li><a href="detail-acquisition.html">Acquisition</a></li>
+        <li><a href="detail-retention.html">Retention</a></li>
+        <li><a href="detail-solutions.html">Solutions</a></li>
+        <li><a href="detail-success.html">Success</a></li>
+        <li><a href="detail-enablement.html">Enablement</a></li>
+    </ul>
+</div>
+
+<button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+<div class="detail-hero">
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb">
+        <a href="index.html">Project NEXUS</a>
+        <span>/</span>
+        <span>Dir. Planning</span>
+    </nav>
+
+    <h1>Director of Planning</h1>
+    <p class="role-subtitle">Strategy Lead • Area Facilitator</p>
+</div>
+
+<div class="detail-content">
+    <div class="detail-section">
+        <h2>Role Overview</h2>
+        <div contenteditable="true" class="detail-editable">
+            The Director of Planning owns the strategic planning cadence, market research priorities, and ensures squads are focused on high-impact initiatives aligned with company objectives.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Key Responsibilities</h2>
+        <div contenteditable="true" class="detail-editable">
+            • Lead quarterly planning
+• Coordinate Market Intel and Data Ops
+• Align squad roadmaps with strategic bets
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Cross-Functional Dependencies</h2>
+        <div contenteditable="true" class="detail-editable">
+            Partners closely with Growth and Enterprise areas for market feedback. Works with Platform for emerging technology opportunities. Reports strategic findings to Head of Product and executive team.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Team Composition</h2>
+        <div contenteditable="true" class="detail-editable">
+            Leads Market Intel squad (Research Pod). Direct reports: squad lead, researchers, analysts. Matrix relationships with SMEs for specialized domains.
+        </div>
+    </div>
+
+</div>
+
+<div class="detail-footer">
+    <div class="detail-footer-nav">
+        <button class="btn-nav" onclick="navigatePrev()" disabled>← Previous Role</button>
+        <button class="btn-back" onclick="window.location.href='index.html'">Back to Index</button>
+        <button class="btn-nav" onclick="navigateNext()">Next Role →</button>
+    </div>
+</div>
+
+<script>
+// Role navigation order
+const roleSequence = [
+    'detail-head-of-product.html',
+    'detail-smes.html',
+    'detail-strategy.html',
+    'detail-platform.html',
+    'detail-growth.html',
+    'detail-enterprise.html',
+    'detail-ops.html',
+    'detail-market-intel.html',
+    'detail-core-infra.html',
+    'detail-data-ops.html',
+    'detail-acquisition.html',
+    'detail-retention.html',
+    'detail-solutions.html',
+    'detail-success.html',
+    'detail-enablement.html'
+];
+
+// Get current page filename
+function getCurrentPage() {
+    return window.location.pathname.split('/').pop() || 'detail-strategy.html';
+}
+
+// Get current index in sequence
+function getCurrentIndex() {
+    const current = getCurrentPage();
+    return roleSequence.indexOf(current);
+}
+
+// Navigate to next role
+function navigateNext() {
+    const current = getCurrentIndex();
+    if (current < roleSequence.length - 1) {
+        window.location.href = roleSequence[current + 1];
+    }
+}
+
+// Navigate to previous role
+function navigatePrev() {
+    const current = getCurrentIndex();
+    if (current > 0) {
+        window.location.href = roleSequence[current - 1];
+    }
+}
+
+// Toggle sidebar
+function toggleSidebar() {
+    const sidebar = document.getElementById('roleSidebar');
+    sidebar.classList.toggle('open');
+}
+
+// Close sidebar when a link is clicked
+document.querySelectorAll('.sidebar-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('roleSidebar').classList.remove('open');
+    });
+});
+
+// Update button states on page load
+window.addEventListener('load', () => {
+    const current = getCurrentIndex();
+    const prevBtn = document.querySelector('button[onclick="navigatePrev()"]');
+    const nextBtn = document.querySelector('button[onclick="navigateNext()"]');
+    
+    if (current === 0) prevBtn.disabled = true;
+    if (current === roleSequence.length - 1) nextBtn.disabled = true;
+    
+    // Mark active link in sidebar
+    document.querySelectorAll('.sidebar-links a').forEach(link => {
+        link.classList.remove('active');
+        if (link.href.includes(getCurrentPage())) {
+            link.classList.add('active');
+        }
+    });
+});
+
+// Close sidebar on escape key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        document.getElementById('roleSidebar').classList.remove('open');
+    }
+});
+</script>
+
+</body>
+</html>

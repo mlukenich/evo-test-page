@@ -1,0 +1,153 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMEs - Project NEXUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="nav-bar no-print">
+        <div class="badge-internal">INTERNAL DOCUMENT // CONFIDENTIAL</div>
+        <button onclick="window.print()" class="btn-download">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Save as PDF
+        </button>
+    </div>
+    <div class="container">
+        <div class="glass-panel">
+            <div class="detail-hero">
+                <a href="index.html" class="back-link">← Back to Topology</a>
+                <h1>Subject Matter Experts (SMEs)</h1>
+                <p class="role-subtitle">Cross-Functional Subject Matter Experts</p>
+            </div>
+            <div class="detail-content">
+                <div class="detail-section">
+                    <h2>Role Overview</h2>
+                    <div contenteditable="true" class="editable-area detail-editable">
+                        The SME pool consists of domain specialists and technical leaders who work across squad boundaries to provide expertise, governance, and best practices. They operate as a support function directly accountable to the Head of Product.
+                    <!DOCTYPE html>
+                    <html lang="en">
+                    <head>
+                        <meta charset="UTF-8">
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                        <title>SMEs - Project NEXUS</title>
+                        <link rel="stylesheet" href="style.css">
+                    </head>
+                    <body>
+
+                    <div class="role-sidebar" id="roleSidebar">
+                        <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+                        <div class="sidebar-header">Roles & Squads</div>
+                        <ul class="sidebar-links">
+                            <li><a href="index.html">← Back to Org Chart</a></li>
+                            <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Management</li>
+                            <li><a href="detail-head-of-product.html">Head of Product</a></li>
+                            <li><a href="detail-smes.html" class="active">SMEs</a></li>
+                            <li><a href="detail-strategy.html">Dir. Planning</a></li>
+                            <li><a href="detail-platform.html">Tech Lead</a></li>
+                            <li><a href="detail-growth.html">Product Dir</a></li>
+                            <li><a href="detail-enterprise.html">Sales Dir</a></li>
+                            <li><a href="detail-ops.html">Ops Lead</a></li>
+                            <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Squads</li>
+                            <li><a href="detail-market-intel.html">Market Intel</a></li>
+                            <li><a href="detail-core-infra.html">Core Infra</a></li>
+                            <li><a href="detail-data-ops.html">Data Ops</a></li>
+                            <li><a href="detail-acquisition.html">Acquisition</a></li>
+                            <li><a href="detail-retention.html">Retention</a></li>
+                            <li><a href="detail-solutions.html">Solutions</a></li>
+                            <li><a href="detail-success.html">Success</a></li>
+                            <li><a href="detail-enablement.html">Enablement</a></li>
+                        </ul>
+                    </div>
+
+                    <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+                    <div class="detail-hero">
+                        <nav class="breadcrumb">
+                            <a href="index.html">Project NEXUS</a>
+                            <span>/</span>
+                            <span>SMEs</span>
+                        </nav>
+
+                        <h1>Subject Matter Experts</h1>
+                        <p class="role-subtitle">Central Subject Matter Experts</p>
+                    </div>
+
+                    <div class="detail-content">
+                        <div class="detail-section">
+                            <h2>Role Overview</h2>
+                            <div contenteditable="true" class="detail-editable">
+                                Subject matter experts are a central pool of deep specialists who advise squads, review architecture, mentor senior ICs, and drive technical standards across the product organization.
+                            </div>
+                            <div class="callout-box">
+                                <strong>Core Principle:</strong> Influence through expertise, not command.
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h2>Key Responsibilities</h2>
+                            <div contenteditable="true" class="detail-editable">
+                                • Provide domain expertise to squads
+                                • Create reusable patterns and guidelines
+                                • Participate in architecture reviews
+                                • Mentor and coach senior engineers and designers
+                            </div>
+                        </div>
+
+                        <div class="detail-section">
+                            <h2>Success Metrics</h2>
+                            <div style="margin-bottom:16px;">
+                                <div class="stats-card"><strong>3-5</strong><span>Squads supported</span></div>
+                                <div class="stats-card"><strong>2+</strong><span>Patterns delivered / quarter</span></div>
+                            </div>
+                            <div contenteditable="true" class="detail-editable">
+                                SME success measured by impact, adoption of guidelines, and positive squad feedback.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="detail-footer">
+                        <div class="detail-footer-nav">
+                            <button class="btn-nav" onclick="navigatePrev()">← Previous Role</button>
+                            <button class="btn-back" onclick="window.location.href='index.html'">Back to Index</button>
+                            <button class="btn-nav" onclick="navigateNext()">Next Role →</button>
+                        </div>
+                    </div>
+
+                    <script>
+                    const roleSequence = [
+                        'detail-head-of-product.html',
+                        'detail-smes.html',
+                        'detail-strategy.html',
+                        'detail-platform.html',
+                        'detail-growth.html',
+                        'detail-enterprise.html',
+                        'detail-ops.html',
+                        'detail-market-intel.html',
+                        'detail-core-infra.html',
+                        'detail-data-ops.html',
+                        'detail-acquisition.html',
+                        'detail-retention.html',
+                        'detail-solutions.html',
+                        'detail-success.html',
+                        'detail-enablement.html'
+                    ];
+
+                    function getCurrentPage() { return window.location.pathname.split('/').pop() || 'detail-smes.html'; }
+                    function getCurrentIndex() { return roleSequence.indexOf(getCurrentPage()); }
+                    function navigateNext() { const current = getCurrentIndex(); if (current < roleSequence.length - 1) window.location.href = roleSequence[current + 1]; }
+                    function navigatePrev() { const current = getCurrentIndex(); if (current > 0) window.location.href = roleSequence[current - 1]; }
+                    function toggleSidebar() { document.getElementById('roleSidebar').classList.toggle('open'); }
+                    document.querySelectorAll('.sidebar-links a').forEach(link => link.addEventListener('click', () => document.getElementById('roleSidebar').classList.remove('open')));
+                    window.addEventListener('load', () => {
+                        const current = getCurrentIndex();
+                        const prevBtn = document.querySelector('button[onclick="navigatePrev()"]');
+                        const nextBtn = document.querySelector('button[onclick="navigateNext()"]');
+                        if (current === 0) prevBtn.disabled = true; if (current === roleSequence.length - 1) nextBtn.disabled = true;
+                        document.querySelectorAll('.sidebar-links a').forEach(link => { link.classList.remove('active'); if (link.href.includes(getCurrentPage())) link.classList.add('active'); });
+                    });
+                    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') document.getElementById('roleSidebar').classList.remove('open'); });
+                    </script>
+
+                    </body>
+                    </html>

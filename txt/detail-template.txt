@@ -1,0 +1,77 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Role Details - Project NEXUS</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nav-bar no-print">
+        <div class="badge-internal">INTERNAL DOCUMENT // CONFIDENTIAL</div>
+        <button onclick="window.print()" class="btn-download">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Save as PDF
+        </button>
+    </div>
+
+    <div class="container">
+        <div class="glass-panel">
+            
+            <div class="detail-hero">
+                <a href="index.html" class="back-link">← Back to Topology</a>
+                <h1>[ROLE / SQUAD NAME]</h1>
+                <p class="role-subtitle">[ROLE LABEL / TEAM TYPE]</p>
+            </div>
+
+            <div class="detail-content">
+                <div class="detail-section">
+                    <h2>Role Overview</h2>
+                    <div contenteditable="true" class="editable-area detail-editable">
+                        <!-- Edit this section with the role's purpose, responsibilities, and key objectives -->
+                        This is a placeholder for the role overview. Describe the primary function, key responsibilities, and strategic importance of this role within the organization.
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Key Responsibilities</h2>
+                    <div contenteditable="true" class="editable-area detail-editable">
+                        <!-- Edit this section with specific responsibilities -->
+                        List the core responsibilities and deliverables for this role. Include both day-to-day activities and strategic initiatives.
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Success Metrics & OKRs</h2>
+                    <div contenteditable="true" class="editable-area detail-editable">
+                        <!-- Edit this section with success criteria -->
+                        Define the key results and success metrics that indicate this role/squad is achieving its objectives.
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Cross-Functional Dependencies</h2>
+                    <div contenteditable="true" class="editable-area detail-editable">
+                        <!-- Edit this section with dependencies -->
+                        Describe how this role/squad interacts with other teams, shared resources, and critical dependencies.
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h2>Team Composition</h2>
+                    <div contenteditable="true" class="editable-area detail-editable">
+                        <!-- Edit this section with team info -->
+                        Outline the team structure, key members, required skill sets, and staffing model.
+                    </div>
+                </div>
+            </div>
+
+            <div class="detail-footer">
+                <a href="index.html" class="btn-back">← Back to Topology</a>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

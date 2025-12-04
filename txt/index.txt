@@ -1,0 +1,273 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organizational Restructure Proposal</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="nav-bar no-print">
+        <div class="badge-internal">INTERNAL DOCUMENT // CONFIDENTIAL</div>
+        <button onclick="window.print()" class="btn-download">
+            <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Save as PDF
+        </button>
+    </div>
+
+    <div class="container">
+        <div class="glass-panel">
+            
+            <div class="hero">
+                <span class="hero-badge">Confidential Proposal</span>
+                <h1>Project [NEXUS]</h1>
+                <p>Transitioning from a command-and-control hierarchy to a distributed network of high-velocity product squads.</p>
+            </div>
+
+            <div class="pillars-section">
+                <div class="grid-4">
+                    <div class="pillar-card">
+                        <div class="pillar-icon icon-blue">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        </div>
+                        <h3>De-coupled</h3>
+                        <p>Reducing dependencies to allow parallel execution tracks.</p>
+                    </div>
+                    
+                    <div class="pillar-card">
+                        <div class="pillar-icon icon-purple">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        </div>
+                        <h3>Flattened</h3>
+                        <p>Minimizing layers between decision makers and execution.</p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon icon-green">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3>Autonomous</h3>
+                        <p>Squads own the "How" and the "When", aligned to the "What".</p>
+                    </div>
+
+                    <div class="pillar-card">
+                        <div class="pillar-icon icon-amber">
+                            <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                        </div>
+                        <h3>Cross-Functional</h3>
+                        <p>Embedded design, engineering, and product in every unit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chart-section">
+                <div class="chart-header">
+                    <div>
+                        <h2>The New Topology</h2>
+                        <p>Visualizing the "Hub and Spoke" Model</p>
+                    </div>
+                    <div class="legend">
+                        <div class="legend-item"><span class="dot dot-lead"></span> Strategic Lead</div>
+                        <div class="legend-item"><span class="dot dot-area"></span> Area Facilitator</div>
+                        <div class="legend-item"><span class="dot dot-squad"></span> Squad</div>
+                    </div>
+                </div>
+
+                <div class="tree">
+                    <ul>
+                        <li>
+                            <a href="detail-head-of-product.html" class="org-card-link">
+                                <div class="org-card root">
+                                    <span class="role-label">Unit Lead</span>
+                                    <span class="role-title">Head of Product</span>
+                                </div>
+                            </a>
+
+                            <!-- First layer: SME (as full org-card) + Managers -->
+                            <ul>
+                                <li>
+                                    <a href="detail-smes.html" class="org-card-link">
+                                        <div class="org-card sme">
+                                            <span class="role-title">SMEs</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="detail-strategy.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Strategy</span>
+                                            <span class="role-title">Dir. Planning</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="detail-platform.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Platform</span>
+                                            <span class="role-title">Tech Lead</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="detail-growth.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Growth</span>
+                                            <span class="role-title">Product Dir</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="detail-enterprise.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Enterprise</span>
+                                            <span class="role-title">Sales Dir</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="detail-ops.html" class="org-card-link">
+                                        <div class="org-card manager">
+                                            <span class="role-label">Ops</span>
+                                            <span class="role-title">Ops Lead</span>
+                                        </div>
+                                    </a>
+                                </li>
+                        </li>
+                    </ul>
+
+                    <!-- Second layer: squads (separate, not nested under managers) -->
+                    <div class="squads-layer">
+                        <ul>
+                            <li>
+                                <a href="detail-market-intel.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="market-intel">
+                                        <span class="role-title">Market Intel</span>
+                                        <span class="role-detail">Research Pod</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-core-infra.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="core-infra">
+                                        <span class="role-title">Core Infra</span>
+                                        <span class="role-detail">Backend</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-data-ops.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="data-ops">
+                                        <span class="role-title">Data Ops</span>
+                                        <span class="role-detail">Analytics</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-acquisition.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="acquisition">
+                                        <span class="role-title">Acquisition</span>
+                                        <span class="role-detail">Full Stack</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-retention.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="retention">
+                                        <span class="role-title">Retention</span>
+                                        <span class="role-detail">Lifecycle</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-solutions.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="solutions">
+                                        <span class="role-title">Solutions</span>
+                                        <span class="role-detail">Integrations</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-success.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="success">
+                                        <span class="role-title">Success</span>
+                                        <span class="role-detail">Support</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="detail-enablement.html" class="org-card-link">
+                                        <div class="org-card squad" data-squad="enablement">
+                                        <span class="role-title">Enablement</span>
+                                        <span class="role-detail">Internal Tools</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div> <div class="dynamics-section">
+                <div class="section-title">
+                    <h2>Operational Dynamics</h2>
+                    <p>Defining how we work, not just how we rank.</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="dynamic-card">
+                        <div class="dynamic-badge">Enablement</div>
+                        <span class="template-hint">[Template: Describe how teams are supported]</span>
+                        <div contenteditable="true" class="editable-area">
+                            Leadership acts as a support function, removing blockers and securing resources. Managers transition from "commanders" to "servant-leaders" who focus on coaching and career development rather than daily task assignment.
+                        </div>
+                    </div>
+
+                    <div class="dynamic-card">
+                        <div class="dynamic-badge">Alignment</div>
+                        <span class="template-hint">[Template: Describe how goals are set]</span>
+                        <div contenteditable="true" class="editable-area">
+                            Objectives are defined via OKRs at the unit level. Teams have full autonomy to define the roadmap and features required to hit those key results. We align on the "Why" and the "What", leaving the "How" to the experts.
+                        </div>
+                    </div>
+
+                    <div class="dynamic-card">
+                        <div class="dynamic-badge">Orchestration</div>
+                        <span class="template-hint">[Template: Cross-team communication]</span>
+                        <div contenteditable="true" class="editable-area">
+                            Area Facilitators ensure cross-squad dependencies are visible. Weekly "Scrum of Scrums" replaces status reports. Information flows laterally between teams rather than vertically up and down a chain.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div>
+                            <span class="t-title">Phase 1</span>
+                            <span class="t-date">Q1 Announce</span>
+                        </div>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item active">
+                        <div class="timeline-dot"></div>
+                        <div>
+                            <span class="t-title" style="color: var(--primary);">Phase 2</span>
+                            <span class="t-date">Q2 Transition</span>
+                        </div>
+                    </div>
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div>
+                            <span class="t-title">Phase 3</span>
+                            <span class="t-date">Q3 Optimize</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMEs - Project NEXUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Role Quick-Links Sidebar -->
+<div class="role-sidebar" id="roleSidebar">
+    <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+    <div class="sidebar-header">Roles & Squads</div>
+    <ul class="sidebar-links">
+        <li><a href="index.html">← Back to Org Chart</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Management</li>
+        <li><a href="detail-head-of-product.html">Head of Product</a></li>
+        <li><a href="detail-smes.html" class="active">SMEs</a></li>
+        <li><a href="detail-strategy.html">Dir. Planning</a></li>
+        <li><a href="detail-platform.html">Tech Lead</a></li>
+        <li><a href="detail-growth.html">Product Dir</a></li>
+        <li><a href="detail-enterprise.html">Sales Dir</a></li>
+        <li><a href="detail-ops.html">Ops Lead</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Squads</li>
+        <li><a href="detail-market-intel.html">Market Intel</a></li>
+        <li><a href="detail-core-infra.html">Core Infra</a></li>
+        <li><a href="detail-data-ops.html">Data Ops</a></li>
+        <li><a href="detail-acquisition.html">Acquisition</a></li>
+        <li><a href="detail-retention.html">Retention</a></li>
+        <li><a href="detail-solutions.html">Solutions</a></li>
+        <li><a href="detail-success.html">Success</a></li>
+        <li><a href="detail-enablement.html">Enablement</a></li>
+    </ul>
+</div>
+
+<button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+<div class="detail-hero">
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb">
+        <a href="index.html">Project NEXUS</a>
+        <span>/</span>
+        <span>SMEs</span>
+    </nav>
+
+    <h1>Subject Matter Experts</h1>
+    <p class="role-subtitle">Strategic Advisors • Cross-Squad Consultants • Domain Experts</p>
+</div>
+
+<div class="detail-content">
+    <div class="detail-section">
+        <h2>Role Overview</h2>
+        <div contenteditable="true" class="detail-editable">
+            Subject Matter Experts (SMEs) are senior individual contributors who report directly to the Head of Product. They serve as central resources across squads, providing domain expertise, mentorship, and strategic guidance without line management responsibilities. SMEs act as bridges between squads and the Head of Product, surfacing cross-functional issues and opportunities.
+        </div>
+        <div class="callout-box">
+            <strong>Core Principle:</strong> SMEs are force multipliers—their value lies in elevating squad capability and alignment, not in decision-making authority.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Key Responsibilities</h2>
+        <div contenteditable="true" class="detail-editable">
+            <strong>1. Domain Expertise & Advisory:</strong> Provide specialized knowledge (e.g., architecture, design systems, analytics methodology) to squads on demand.
+
+            <strong>2. Cross-Squad Patterns:</strong> Identify and codify best practices, design patterns, and reusable solutions that benefit multiple teams.
+
+            <strong>3. Escalation & Risk Detection:</strong> Attend squad standups, scrum-of-scrums, and planning sessions. Flag technical debt, architectural risks, and misalignments early.
+
+            <strong>4. Junior Developer Mentorship:</strong> Invest in growing early-career engineers and designers through hands-on mentoring and code/design reviews.
+
+            <strong>5. Strategic Initiatives:</strong> Lead time-bound projects that require deep expertise or cross-squad coordination (e.g., auth system overhaul, design system v2).
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Success Metrics & OKRs</h2>
+        <div style="margin-bottom: 16px;">
+            <div class="stats-card">
+                <strong>8-10 hrs/week</strong>
+                <span>Mentoring & consulting time</span>
+            </div>
+            <div class="stats-card">
+                <strong>3-5</strong>
+                <span>Squads actively supported</span>
+            </div>
+            <div class="stats-card">
+                <strong>2+</strong>
+                <span>Patterns/guidelines codified per quarter</span>
+            </div>
+        </div>
+        <div contenteditable="true" class="detail-editable">
+            SME success is measured by:
+            • Squad feedback on helpfulness and responsiveness
+            • Velocity improvements in teams they mentor
+            • Reduction in rework/technical debt in their domain
+            • Junior developer progression and retention
+            • Quality and adoption of patterns/guidelines created
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Cross-Functional Dependencies</h2>
+        <div contenteditable="true" class="detail-editable">
+            <strong>Squads:</strong> SMEs must maintain strong relationships with squad leads and tech leads. Regular 1:1s and participation in squad planning ensures relevance.
+
+            <strong>Head of Product:</strong> Weekly sync to escalate risks, report on squad health, and discuss strategic technical decisions.
+
+            <strong>Hiring & Recruiting:</strong> SMEs should participate in technical interviews and help set hiring bar for their domain.
+
+            <strong>Platform/Infrastructure Squads:</strong> Close alignment with teams that own shared systems (auth, data pipelines, CI/CD) to prevent siloed solutions.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Team Composition & Reporting Structure</h2>
+        <div contenteditable="true" class="detail-editable">
+            Typically 2-3 SMEs report directly to Head of Product. Their mix depends on organizational needs:
+            • 1 Principal Engineer or Architect (infrastructure, scalability)
+            • 1 Design Systems Lead (UI/UX consistency)
+            • 1 Analytics/Data Specialist (optional, emerging focus)
+
+            SMEs do not have direct reports but influence through expertise and mentoring. They should be given flexibility to spend 20-30% of time on personal growth and strategic projects.
+        </div>
+    </div>
+</div>
+
+<div class="detail-footer">
+    <div class="detail-footer-nav">
+        <button class="btn-nav" onclick="navigatePrev()">← Previous Role</button>
+        <button class="btn-back" onclick="window.location.href='index.html'">Back to Index</button>
+        <button class="btn-nav" onclick="navigateNext()">Next Role →</button>
+    </div>
+</div>
+
+<script>
+const roleSequence = [
+    'detail-head-of-product.html',
+    'detail-smes.html',
+    'detail-strategy.html',
+    'detail-platform.html',
+    'detail-growth.html',
+    'detail-enterprise.html',
+    'detail-ops.html',
+    'detail-market-intel.html',
+    'detail-core-infra.html',
+    'detail-data-ops.html',
+    'detail-acquisition.html',
+    'detail-retention.html',
+    'detail-solutions.html',
+    'detail-success.html',
+    'detail-enablement.html'
+];
+
+function getCurrentPage() {
+    return window.location.pathname.split('/').pop() || 'detail-smes.html';
+}
+
+function getCurrentIndex() {
+    const current = getCurrentPage();
+    return roleSequence.indexOf(current);
+}
+
+function navigateNext() {
+    const current = getCurrentIndex();
+    if (current < roleSequence.length - 1) {
+        window.location.href = roleSequence[current + 1];
+    }
+}
+
+function navigatePrev() {
+    const current = getCurrentIndex();
+    if (current > 0) {
+        window.location.href = roleSequence[current - 1];
+    }
+}
+
+function toggleSidebar() {
+    const sidebar = document.getElementById('roleSidebar');
+    sidebar.classList.toggle('open');
+}
+
+document.querySelectorAll('.sidebar-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('roleSidebar').classList.remove('open');
+    });
+});
+
+window.addEventListener('load', () => {
+    const current = getCurrentIndex();
+    const prevBtn = document.querySelector('button[onclick="navigatePrev()"]');
+    const nextBtn = document.querySelector('button[onclick="navigateNext()"]');
+    
+    if (current === 0) prevBtn.disabled = true;
+    if (current === roleSequence.length - 1) nextBtn.disabled = true;
+    
+    document.querySelectorAll('.sidebar-links a').forEach(link => {
+        link.classList.remove('active');
+        if (link.href.includes(getCurrentPage())) {
+            link.classList.add('active');
+        }
+    });
+});
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        document.getElementById('roleSidebar').classList.remove('open');
+    }
+});
+</script>
+
+</body>
+</html>

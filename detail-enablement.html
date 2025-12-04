@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -6,62 +7,187 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="nav-bar no-print">
-        <div class="badge-internal">INTERNAL DOCUMENT // CONFIDENTIAL</div>
-        <button onclick="window.print()" class="btn-download"><svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg></button>
-    </div>
-    <div class="container">
-        <div class="glass-panel">
-            <div class="detail-hero">
-                <a href="index.html" class="back-link">← Back to Topology</a>
-                <h1>Enablement Squad</h1>
-                <p class="role-subtitle">Internal Tools - Operational Infrastructure</p>
-            </div>
-            <div class="detail-content">
-                <div class="detail-section">
-                    <h2>Role Overview</h2>
-                    <div contenteditable="true" class="editable-area detail-editable">
-                        Enablement builds and maintains internal tools, processes, and infrastructure that allows squads to operate autonomously. Focuses on productivity, self-service, and operational excellence.
-                    </div>
-                </div>
-                <div class="detail-section">
-                    <h2>Key Responsibilities</h2>
-                    <div contenteditable="true" class="editable-area detail-editable">
-                        • Build internal tools and dashboards
-                        • Manage billing, provisioning, and account systems
-                        • Provide squad onboarding and training
-                        • Maintain documentation and runbooks
-                        • Support operational processes across organization
-                        • Identify and eliminate process bottlenecks
-                    </div>
-                </div>
-                <div class="detail-section">
-                    <h2>Success Metrics & OKRs</h2>
-                    <div contenteditable="true" class="editable-area detail-editable">
-                        • Tool adoption: 95%+
-                        • Onboarding time: < 2 weeks
-                        • Self-service resolution rate: 90%+
-                        • Process efficiency: 20% improvement YoY
-                        • Team productivity: 15% improvement
-                    </div>
-                </div>
-                <div class="detail-section">
-                    <h2>Cross-Functional Dependencies</h2>
-                    <div contenteditable="true" class="editable-area detail-editable">
-                        Supports all squads with tools and processes. Works with Platform on infrastructure. Partners with HR and Finance on operational initiatives. Coordinates with all areas on enablement needs.
-                    </div>
-                </div>
-                <div class="detail-section">
-                    <h2>Team Composition</h2>
-                    <div contenteditable="true" class="editable-area detail-editable">
-                        3-5 full-stack engineers, operations specialists, process managers. Led by engineering lead reporting to Ops Lead. Close collaboration with Finance and HR teams.
-                    </div>
-                </div>
-            </div>
-            <div class="detail-footer">
-                <a href="index.html" class="btn-back">← Back to Topology</a>
-            </div>
+
+<!-- Role Quick-Links Sidebar -->
+<div class="role-sidebar" id="roleSidebar">
+    <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+    <div class="sidebar-header">Roles & Squads</div>
+    <ul class="sidebar-links">
+        <li><a href="index.html" class="active">← Back to Org Chart</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Management</li>
+        <li><a href="detail-head-of-product.html">Head of Product</a></li>
+        <li><a href="detail-smes.html">SMEs</a></li>
+        <li><a href="detail-strategy.html">Dir. Planning</a></li>
+        <li><a href="detail-platform.html">Tech Lead</a></li>
+        <li><a href="detail-growth.html">Product Dir</a></li>
+        <li><a href="detail-enterprise.html">Sales Dir</a></li>
+        <li><a href="detail-ops.html">Ops Lead</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Squads</li>
+        <li><a href="detail-market-intel.html">Market Intel</a></li>
+        <li><a href="detail-core-infra.html">Core Infra</a></li>
+        <li><a href="detail-data-ops.html">Data Ops</a></li>
+        <li><a href="detail-acquisition.html">Acquisition</a></li>
+        <li><a href="detail-retention.html">Retention</a></li>
+        <li><a href="detail-solutions.html">Solutions</a></li>
+        <li><a href="detail-success.html">Success</a></li>
+        <li><a href="detail-enablement.html">Enablement</a></li>
+    </ul>
+</div>
+
+<button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+<div class="detail-hero">
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb">
+        <a href="index.html">Project NEXUS</a>
+        <span>/</span>
+        <span>Enablement</span>
+    </nav>
+
+    <h1>Enablement Squad</h1>
+    <p class="role-subtitle">Internal Tools - Operational Infrastructure</p>
+</div>
+
+<div class="detail-content">
+    <div class="detail-section">
+        <h2>Role Overview</h2>
+        <div contenteditable="true" class="detail-editable">
+            Enablement builds and maintains internal tools, processes, and infrastructure that allows squads to operate autonomously. Focuses on productivity, self-service, and operational excellence.
         </div>
     </div>
+
+    <div class="detail-section">
+        <h2>Key Responsibilities</h2>
+        <div contenteditable="true" class="detail-editable">
+            • Build internal tools and dashboards
+• Manage billing, provisioning, and account systems
+• Provide squad onboarding and training
+• Maintain documentation and runbooks
+• Support operational processes across organization
+• Identify and eliminate process bottlenecks
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Success Metrics & OKRs</h2>
+        <div contenteditable="true" class="detail-editable">
+            • Tool adoption: 95%+
+• Onboarding time: < 2 weeks
+• Self-service resolution rate: 90%+
+• Process efficiency: 20% improvement YoY
+• Team productivity: 15% improvement
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Cross-Functional Dependencies</h2>
+        <div contenteditable="true" class="detail-editable">
+            Supports all squads with tools and processes. Works with Platform on infrastructure. Partners with HR and Finance on operational initiatives. Coordinates with all areas on enablement needs.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Team Composition</h2>
+        <div contenteditable="true" class="detail-editable">
+            3-5 full-stack engineers, operations specialists, process managers. Led by engineering lead reporting to Ops Lead. Close collaboration with Finance and HR teams.
+        </div>
+    </div>
+
+</div>
+
+<div class="detail-footer">
+    <div class="detail-footer-nav">
+        <button class="btn-nav" onclick="navigatePrev()" disabled>← Previous Role</button>
+        <button class="btn-back" onclick="window.location.href='index.html'">Back to Index</button>
+        <button class="btn-nav" onclick="navigateNext()">Next Role →</button>
+    </div>
+</div>
+
+<script>
+// Role navigation order
+const roleSequence = [
+    'detail-head-of-product.html',
+    'detail-smes.html',
+    'detail-strategy.html',
+    'detail-platform.html',
+    'detail-growth.html',
+    'detail-enterprise.html',
+    'detail-ops.html',
+    'detail-market-intel.html',
+    'detail-core-infra.html',
+    'detail-data-ops.html',
+    'detail-acquisition.html',
+    'detail-retention.html',
+    'detail-solutions.html',
+    'detail-success.html',
+    'detail-enablement.html'
+];
+
+// Get current page filename
+function getCurrentPage() {
+    return window.location.pathname.split('/').pop() || 'detail-enablement.html';
+}
+
+// Get current index in sequence
+function getCurrentIndex() {
+    const current = getCurrentPage();
+    return roleSequence.indexOf(current);
+}
+
+// Navigate to next role
+function navigateNext() {
+    const current = getCurrentIndex();
+    if (current < roleSequence.length - 1) {
+        window.location.href = roleSequence[current + 1];
+    }
+}
+
+// Navigate to previous role
+function navigatePrev() {
+    const current = getCurrentIndex();
+    if (current > 0) {
+        window.location.href = roleSequence[current - 1];
+    }
+}
+
+// Toggle sidebar
+function toggleSidebar() {
+    const sidebar = document.getElementById('roleSidebar');
+    sidebar.classList.toggle('open');
+}
+
+// Close sidebar when a link is clicked
+document.querySelectorAll('.sidebar-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('roleSidebar').classList.remove('open');
+    });
+});
+
+// Update button states on page load
+window.addEventListener('load', () => {
+    const current = getCurrentIndex();
+    const prevBtn = document.querySelector('button[onclick="navigatePrev()"]');
+    const nextBtn = document.querySelector('button[onclick="navigateNext()"]');
+    
+    if (current === 0) prevBtn.disabled = true;
+    if (current === roleSequence.length - 1) nextBtn.disabled = true;
+    
+    // Mark active link in sidebar
+    document.querySelectorAll('.sidebar-links a').forEach(link => {
+        link.classList.remove('active');
+        if (link.href.includes(getCurrentPage())) {
+            link.classList.add('active');
+        }
+    });
+});
+
+// Close sidebar on escape key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        document.getElementById('roleSidebar').classList.remove('open');
+    }
+});
+</script>
+
 </body>
 </html>

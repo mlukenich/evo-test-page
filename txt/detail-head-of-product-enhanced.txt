@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Head of Product - Project NEXUS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Role Quick-Links Sidebar -->
+<div class="role-sidebar" id="roleSidebar">
+    <button class="sidebar-close" onclick="toggleSidebar()">✕</button>
+    <div class="sidebar-header">Roles & Squads</div>
+    <ul class="sidebar-links">
+        <li><a href="index.html" class="active">← Back to Org Chart</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Management</li>
+        <li><a href="detail-head-of-product.html" class="active">Head of Product</a></li>
+        <li><a href="detail-smes.html">SMEs</a></li>
+        <li><a href="detail-strategy.html">Dir. Planning</a></li>
+        <li><a href="detail-platform.html">Tech Lead</a></li>
+        <li><a href="detail-growth.html">Product Dir</a></li>
+        <li><a href="detail-enterprise.html">Sales Dir</a></li>
+        <li><a href="detail-ops.html">Ops Lead</a></li>
+        <li style="margin-top: 12px; padding: 8px 16px; color: var(--slate-400); font-size: 0.7rem; text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Squads</li>
+        <li><a href="detail-market-intel.html">Market Intel</a></li>
+        <li><a href="detail-core-infra.html">Core Infra</a></li>
+        <li><a href="detail-data-ops.html">Data Ops</a></li>
+        <li><a href="detail-acquisition.html">Acquisition</a></li>
+        <li><a href="detail-retention.html">Retention</a></li>
+        <li><a href="detail-solutions.html">Solutions</a></li>
+        <li><a href="detail-success.html">Success</a></li>
+        <li><a href="detail-enablement.html">Enablement</a></li>
+    </ul>
+</div>
+
+<button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+
+<div class="detail-hero">
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb">
+        <a href="index.html">Project NEXUS</a>
+        <span>/</span>
+        <span>Head of Product</span>
+    </nav>
+
+    <h1>Head of Product</h1>
+    <p class="role-subtitle">Strategic Leader • Unit Lead • Vision Architect</p>
+</div>
+
+<div class="detail-content">
+    <div class="detail-section">
+        <h2>Role Overview</h2>
+        <div contenteditable="true" class="detail-editable">
+            The Head of Product is the strategic leader for the entire product organization, responsible for defining the vision, setting organizational priorities, and ensuring alignment across all squads and area facilitators. This role owns the "What" and "Why," delegating the "How" to empowered teams.
+        </div>
+        <div class="callout-box">
+            <strong>Key Philosophy:</strong> Serve as a servant-leader who removes blockers, enables autonomy, and builds a culture of innovation and accountability.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Key Responsibilities</h2>
+        <div contenteditable="true" class="detail-editable">
+            <strong>1. Strategic Vision & Direction:</strong> Define the long-term product vision, quarterly OKRs, and roadmap themes that align with company strategy.
+
+            <strong>2. Squad Enablement:</strong> Provide resources, mentorship, and career development opportunities to area facilitators and squad leaders. Remove organizational friction.
+
+            <strong>3. Cross-Functional Alignment:</strong> Host "Scrum of Scrums" weekly to ensure dependencies are visible and teams stay coordinated without micromanagement.
+
+            <strong>4. Stakeholder Communication:</strong> Regularly communicate progress, risks, and strategy to executive leadership and the broader organization.
+
+            <strong>5. Culture & Org Design:</strong> Shape the product culture to be autonomous, cross-functional, and data-driven. Iterate on org structure as needed.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Success Metrics & OKRs</h2>
+        <div style="margin-bottom: 16px;">
+            <div class="stats-card">
+                <strong>70%+</strong>
+                <span>Squad Autonomy Score (via survey)</span>
+            </div>
+            <div class="stats-card">
+                <strong>90%+</strong>
+                <span>OKR Alignment Rate</span>
+            </div>
+            <div class="stats-card">
+                <strong>&lt;2</strong>
+                <span>Weeks blocked dependencies avg</span>
+            </div>
+        </div>
+        <div contenteditable="true" class="detail-editable">
+            Individual OKRs should align with:
+            • Squad autonomy and enablement metrics
+            • Cross-functional collaboration effectiveness
+            • Product outcome metrics (growth, retention, revenue)
+            • Organization health (retention, promotion rate, engagement)
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Cross-Functional Dependencies</h2>
+        <div contenteditable="true" class="detail-editable">
+            <strong>Engineering Leadership:</strong> Collaborate on technical roadmap and capacity planning. Ensure product decisions are technically feasible.
+
+            <strong>Design Leadership:</strong> Partner on design system evolution and user experience vision. Ensure design is embedded in squad prioritization.
+
+            <strong>Data & Analytics:</strong> Leverage data to inform OKRs, measure success, and reduce bias in decision-making.
+
+            <strong>Finance & Operations:</strong> Coordinate on budget allocation, headcount planning, and resource allocation across squads.
+
+            <strong>People & Culture:</strong> Align on career development frameworks, hiring, and retention strategies.
+        </div>
+        <div class="callout-box">
+            <strong>Critical Dependency:</strong> Weekly sync with SMEs to ensure emergent issues are surfaced and escalated rapidly.
+        </div>
+    </div>
+
+    <div class="detail-section">
+        <h2>Team Composition & Reporting Structure</h2>
+        <div contenteditable="true" class="detail-editable">
+            The Head of Product directly leads:
+            • 5 Area Facilitators (one per strategy/platform/growth/enterprise/ops domain)
+            • 2-3 Subject Matter Experts (embedded as central resource)
+            • 1 Head of Analytics or equivalent (optional, can report to Data Operations squad)
+
+            Indirectly influences:
+            • 8 Product Squads (Market Intel, Core Infra, Data Ops, Acquisition, Retention, Solutions, Success, Enablement)
+            • ~60-80 total engineers, designers, and analysts across organization
+
+            This "Hub & Spoke" model enables high autonomy while maintaining strategic alignment.
+        </div>
+    </div>
+</div>
+
+<div class="detail-footer">
+    <div class="detail-footer-nav">
+        <button class="btn-nav" onclick="navigatePrev()" disabled>← Previous Role</button>
+        <button class="btn-back" onclick="window.location.href='index.html'">Back to Index</button>
+        <button class="btn-nav" onclick="navigateNext()">Next Role →</button>
+    </div>
+</div>
+
+<script>
+// Role navigation order
+const roleSequence = [
+    'detail-head-of-product.html',
+    'detail-smes.html',
+    'detail-strategy.html',
+    'detail-platform.html',
+    'detail-growth.html',
+    'detail-enterprise.html',
+    'detail-ops.html',
+    'detail-market-intel.html',
+    'detail-core-infra.html',
+    'detail-data-ops.html',
+    'detail-acquisition.html',
+    'detail-retention.html',
+    'detail-solutions.html',
+    'detail-success.html',
+    'detail-enablement.html'
+];
+
+// Get current page filename
+function getCurrentPage() {
+    return window.location.pathname.split('/').pop() || 'detail-head-of-product.html';
+}
+
+// Get current index in sequence
+function getCurrentIndex() {
+    const current = getCurrentPage();
+    return roleSequence.indexOf(current);
+}
+
+// Navigate to next role
+function navigateNext() {
+    const current = getCurrentIndex();
+    if (current < roleSequence.length - 1) {
+        window.location.href = roleSequence[current + 1];
+    }
+}
+
+// Navigate to previous role
+function navigatePrev() {
+    const current = getCurrentIndex();
+    if (current > 0) {
+        window.location.href = roleSequence[current - 1];
+    }
+}
+
+// Toggle sidebar
+function toggleSidebar() {
+    const sidebar = document.getElementById('roleSidebar');
+    sidebar.classList.toggle('open');
+}
+
+// Close sidebar when a link is clicked
+document.querySelectorAll('.sidebar-links a').forEach(link => {
+    link.addEventListener('click', () => {
+        document.getElementById('roleSidebar').classList.remove('open');
+    });
+});
+
+// Update button states on page load
+window.addEventListener('load', () => {
+    const current = getCurrentIndex();
+    const prevBtn = document.querySelector('button[onclick="navigatePrev()"]');
+    const nextBtn = document.querySelector('button[onclick="navigateNext()"]');
+    
+    if (current === 0) prevBtn.disabled = true;
+    if (current === roleSequence.length - 1) nextBtn.disabled = true;
+    
+    // Mark active link in sidebar
+    document.querySelectorAll('.sidebar-links a').forEach(link => {
+        link.classList.remove('active');
+        if (link.href.includes(getCurrentPage())) {
+            link.classList.add('active');
+        }
+    });
+});
+
+// Close sidebar on escape key
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+        document.getElementById('roleSidebar').classList.remove('open');
+    }
+});
+</script>
+
+</body>
+</html>
